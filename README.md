@@ -11,6 +11,7 @@
 
 <h2 align="center">Connect me on my socials</h2>
 
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-BE123C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/buildwithvrush/)
 [![Email](https://img.shields.io/badge/EMAIL-9F1239?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.vrushali.pandey@gmail.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-881337?style=for-the-badge&logo=github&logoColor=white)](https://github.com/buildwithvrush)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-BE123C?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/vrush.pandey)
